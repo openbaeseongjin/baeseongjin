@@ -30,7 +30,7 @@
         "format:check": "prettier --check \"src/**/*.js\" \"scripts/**/*.mjs\" \"tools/**/*.{js,html,css}\" \"*.html\""
     },
     "dependencies": {
-        "ws": "8.21.3"
+        "ws": "8.23.0"
     },
     "devDependencies": {
         "prettier": "^3.8.4"
